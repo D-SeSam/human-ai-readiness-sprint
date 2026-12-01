@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Human-AI Readiness Sprint</title>
+  <meta name="description" content="KI-Nutzung reflektieren, Dialog erproben und ein persönliches Kurzprofil für künftige Chats erstellen." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#choose">Direkt zum Sprint</a>
+
+  <main class="app">
+    <header class="hero" id="top">
+      <section class="hero-copy" aria-labelledby="page-title">
+        <p class="eyebrow">Human-AI Innovation Readiness Sprint</p>
+        <h1 id="page-title">Choose. Challenge. Set.</h1>
+        <p class="lead">
+          Schau auf deine bisherige KI-Nutzung, probiere den Dialog aus und lege persönliche Arbeitsregeln für künftige Chats fest.
+        </p>
+        <div class="hero-meta" aria-label="Sprint Eckdaten">
+          <span>45 Min · CUP Contract Labs</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button primary" href="#choose">Sprint starten</a>
+        </div>
+      </section>
+
+      <aside class="outcome-card" aria-label="Ergebnisse des Sprints">
+        <h2>Was du mitnimmst</h2>
+        <div class="outcome-list">
+          <article>
+            <span class="step-dot choose">1</span>
+            <div>
+              <h3>Cases und Modi</h3>
+              <p>Deine Beispiele für den Austausch auf den Inspirations-Inseln.</p>
+            </div>
+          </article>
+          <article>
+            <span class="step-dot challenge">2</span>
+            <div>
+              <h3>Dialog</h3>
+              <p>Zwei Gesprächsrunden zu einer eigenen Frage.</p>
+            </div>
+          </article>
+          <article>
+            <span class="step-dot set">3</span>
+            <div>
+              <h3>Kurzprofil</h3>
+              <p>Persönliche Arbeitsregeln für künftige Chats.</p>
+            </div>
+          </article>
+        </div>
+      </aside>
+    </header>
+
+    <nav class="progress-nav" aria-label="Sprint Navigation">
+      <a href="#choose"><span>1</span>Choose</a>
+      <a href="#challenge"><span>2</span>Challenge</a>
+      <a href="#set"><span>3</span>Set</a>
+    </nav>
+
+    <section id="choose" class="module module-choose">
+      <div class="module-heading">
+        <div>
+          <p class="module-kicker">1 · Choose · 15 Min.</p>
+          <h2>Wie nutzt du KI heute?</h2>
+        </div>
+        <p>Wähle einen oder zwei Cases, in denen du schon KI einsetzt. Schau dir pro Case einen konkreten Schritt an. Was übernimmt KI, was machst du selbst? Ordne den Schritt anhand der Übersicht ein.</p>
+      </div>
+
+      <table class="continuum-table" role="table" aria-label="Agency-Kontinuum mit Gewinn, Preis und Voraussetzung">
+        <thead role="rowgroup">
+          <tr role="row">
+            <th role="columnheader" scope="col">Modus</th>
+            <th role="columnheader" scope="col">Gewinn</th>
+            <th role="columnheader" scope="col">Preis</th>
+            <th role="columnheader" scope="col">Voraussetzung</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row">
+            <th role="rowheader" scope="row">1 · Eigenarbeit</th>
+            <td role="cell" data-label="Gewinn">Orientierung, eigene Perspektive, Lernen</td>
+            <td role="cell" data-label="Preis">Mehr Zeit pro Ergebnis</td>
+            <td role="cell" data-label="Voraussetzung">Ich habe Zeit und will selbst denken.</td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">2 · Zuarbeit</th>
+            <td role="cell" data-label="Gewinn">Tempo, Kapazität</td>
+            <td role="cell" data-label="Preis">Weniger Tiefe und Eigenständigkeit</td>
+            <td role="cell" data-label="Voraussetzung">Ich kann die Ergebnisse schnell beurteilen.</td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">3 · Dialog</th>
+            <td role="cell" data-label="Gewinn">Tiefe, robustere Ideen</td>
+            <td role="cell" data-label="Preis">Mühe, Zeit</td>
+            <td role="cell" data-label="Voraussetzung">Raum für mehrere Runden und echten Widerspruch.</td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">4 · Ausarbeitung</th>
+            <td role="cell" data-label="Gewinn">Einheitlichkeit, Menge</td>
+            <td role="cell" data-label="Preis">Weniger Nuance und Flexibilität</td>
+            <td role="cell" data-label="Voraussetzung">Klare Kriterien und eine eingeplante Prüfung.</td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">5 · Leitplanken</th>
+            <td role="cell" data-label="Gewinn">Reichweite, Entlastung</td>
+            <td role="cell" data-label="Preis">Weniger Kontrolle im Einzelfall, weniger Übung</td>
+            <td role="cell" data-label="Voraussetzung">Grenzen sind gesetzt. Fehler fallen auf und sind verkraftbar.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <section class="panel task-lens">
+        <div class="task-lens-intro">
+          <h3>Cases für die Inspirations-Inseln</h3>
+          <p>Schau beim heutigen Modus auf Gewinn, Preis und Voraussetzung. Halte fest, was für dich gut funktioniert oder was du auf den Inseln besprechen möchtest.</p>
+        </div>
+        <div class="task-lens-body">
+          <label class="case-description-label" for="caseDescription">Dein bisheriger KI-Einsatz</label>
+          <form id="caseForm" class="task-lens-grid">
+            <input id="caseDescription" name="case" required pattern=".*\S.*" placeholder="Was machst du, was übernimmt KI?" />
+            <label>Heutiger Modus
+              <select name="mode" required>
+                <option value="" disabled selected>Modus wählen</option>
+                <option value="human">1 · Eigenarbeit</option>
+                <option value="assisted">2 · Zuarbeit</option>
+                <option value="dialog">3 · Dialog</option>
+                <option value="supervised">4 · Ausarbeitung</option>
+                <option value="delegated">5 · Leitplanken</option>
+              </select>
+            </label>
+            <label>Was passt, was würdest du ändern? <span class="optional">optional</span>
+              <input name="reflection" placeholder="Das passt, weil … oder nächstes Mal würde ich …" />
+            </label>
+            <button class="button secondary" type="submit">Case hinzufügen</button>
+          </form>
+          <div class="task-list-wrap">
+            <div class="task-list-head">
+              <strong>Deine Notizen</strong>
+              <button id="copyCaseNotesBtn" class="button mini" type="button" disabled>Notizen kopieren</button>
+            </div>
+            <div id="caseList" class="task-lens-list empty" aria-live="polite" tabindex="0">Hier erscheinen deine Cases und Einschätzungen.</div>
+          </div>
+        </div>
+      </section>
+      <div class="module-next">
+        <a class="button mini ghost-btn" href="#challenge">Weiter zum Dialog</a>
+      </div>
+    </section>
+
+    <section id="challenge" class="module module-challenge">
+      <div class="module-heading">
+        <div>
+          <p class="module-kicker">2 · Challenge · 18 Min.</p>
+          <h2>Modus 3 ausprobieren: Dialog</h2>
+        </div>
+        <p>
+          Wo würde dir Widerspruch weiterhelfen? Greif eine offene Frage aus einem deiner Cases auf oder nimm eine andere aus deinem Alltag. Wähle dafür eines der drei Sparring-Formate.
+        </p>
+      </div>
+
+      <div class="sparring-grid" id="sparringGrid" aria-label="Sparring Formate">
+        <button class="sparring-card active" data-sparring="robust" type="button">
+          <h3>Robustheits-Check</h3>
+          <p>Wo könnte meine Idee scheitern und wie mache ich sie robuster?</p>
+        </button>
+        <button class="sparring-card" data-sparring="layers" type="button">
+          <h3>Schichten-Analyse</h3>
+          <p>Welche ungeprüfte Annahme trägt meine Einschätzung?</p>
+        </button>
+        <button class="sparring-card" data-sparring="experts" type="button">
+          <h3>Experten-Diskussion</h3>
+          <p>Wie beurteilen simulierte Fachperspektiven meine Entscheidung?</p>
+        </button>
+      </div>
+
+      <div class="workspace two-col">
+        <form id="sparringForm" class="panel form-panel">
+          <label id="sparringMainLabel">Idee, Strategie oder Entscheidung
+            <textarea name="main" required placeholder="Beschreibe kurz, woran du arbeitest..."></textarea>
+          </label>
+
+          <label id="sparringContextLabel">Relevanter Kontext <span class="optional">optional</span>
+            <textarea name="context" placeholder="Zielgruppe, Ziel, aktueller Stand, Einschränkungen, Unsicherheiten..."></textarea>
+          </label>
+
+          <button class="button primary wide" type="submit">Sparring-Prompt generieren</button>
+        </form>
+
+        <section class="panel output-panel" aria-live="polite">
+          <div class="outputHeader">
+            <div>
+              <p class="small-label">Output</p>
+              <h3>Sparring-Prompt</h3>
+            </div>
+            <button id="copySparringBtn" class="button mini" type="button" disabled>Kopieren</button>
+          </div>
+          <p class="output-hint">Kopiere den Prompt in einen Chat. Greif in Runde zwei einen Einwand auf. Eine mögliche Rückfrage ist „Woran könnte ich prüfen, ob das stimmt?“</p>
+          <pre id="sparringResult" tabindex="0">Hier erscheint der Sparring-Prompt zu deiner Frage.</pre>
+        </section>
+      </div>
+      <div class="module-next">
+        <a class="button mini ghost-btn" href="#set">Weiter zum Kurzprofil</a>
+      </div>
+    </section>
+
+    <section id="set" class="module module-set">
+      <div class="module-heading">
+        <div>
+          <p class="module-kicker">3 · Set · 12 Min.</p>
+          <h2>Dein Kurzprofil</h2>
+        </div>
+        <p>
+          Wie soll ChatGPT künftig mit dir arbeiten? Wähle die Regeln, die zu dir passen, und sichere sie als persönliches Kurzprofil.
+        </p>
+      </div>
+
+      <div class="workspace two-col">
+        <form id="profileForm" class="panel form-panel">
+          <fieldset class="form-section rules-section">
+            <legend>Arbeitsregeln</legend>
+            <div class="rule-box">
+              <label class="check"><input type="checkbox" checked name="rule_useful"> Komm zügig zum Punkt.</label>
+              <label class="check"><input type="checkbox" checked name="rule_uncertainty"> Trenne Belege von Annahmen.</label>
+              <label class="check"><input type="checkbox" checked name="rule_assumptions"> Benenne Lücken und frage gezielt nach.</label>
+              <label class="check"><input type="checkbox" checked name="rule_constructive"> Widersprich begründet und zeige, wie ich den Einwand prüfen kann.</label>
+              <label class="check"><input type="checkbox" checked name="rule_responsibility"> Lass die Entscheidung bei mir.</label>
+            </div>
+          </fieldset>
+
+          <details class="profile-options">
+            <summary>Ton, Länge und persönlichen Kontext anpassen</summary>
+            <fieldset class="form-section">
+              <legend>Antwortverhalten</legend>
+              <div class="form-grid">
+                <label>Antwortlänge
+                  <input type="range" name="length" min="1" max="5" value="3" />
+                  <span class="rangeHelp">1 = sehr knapp · 5 = ausführlich</span>
+                </label>
+
+                <label>Ton
+                  <select name="tone">
+                    <option>Klar & professionell</option>
+                    <option>Direkt & kritisch-konstruktiv</option>
+                    <option>Warm & unterstützend</option>
+                    <option>Nüchtern & analytisch</option>
+                    <option>Kreativ & explorativ</option>
+                  </select>
+                </label>
+
+                <label>Struktur
+                  <select name="structure">
+                    <option>Erst Fazit, dann Begründung</option>
+                    <option>Kurze Absätze</option>
+                    <option>Kategorien & Kriterien</option>
+                    <option>Schritt für Schritt</option>
+                    <option>Optionen + Empfehlung</option>
+                  </select>
+                </label>
+
+                <label>Rückfragen
+                  <select name="clarify">
+                    <option>Nur wenn nötig</option>
+                    <option>Erst klären, dann antworten</option>
+                    <option>Mit Annahmen starten</option>
+                  </select>
+                </label>
+
+                <label>Umgang mit Unsicherheit
+                  <select name="uncertainty">
+                    <option>Unsicherheit klar markieren</option>
+                    <option>Risiken kurz nennen</option>
+                    <option>Mehrere Perspektiven zeigen</option>
+                  </select>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section optional-section">
+              <legend>Persönlicher Kontext</legend>
+              <p class="field-help">Verwende nur Angaben, die du in ChatGPT verwenden darfst.</p>
+
+              <label>Wichtige Infos über mich <span class="optional">optional</span>
+                <textarea name="context" placeholder="z. B. Rolle, Arbeitsweise, Sprache, Fachgebiet, bevorzugte Formate, typische Zielgruppen, Dinge, die KI über mich wissen sollte"></textarea>
+              </label>
+
+
+              <label>Was soll KI vermeiden? <span class="optional">optional</span>
+                <textarea name="annoyances" placeholder="z. B. lange Einleitungen, oberflächliche Tipps, künstliche Begeisterung, Scheinsicherheit, zu viele Listen"></textarea>
+              </label>
+
+              <label>Was soll KI unbedingt tun? <span class="optional">optional</span>
+                <textarea name="musts" placeholder="z. B. relevante Gegenfragen stellen, Kriterien vorschlagen, Beispiele geben, ehrliches Feedback geben"></textarea>
+              </label>
+            </fieldset>
+          </details>
+
+          <button class="button primary wide" type="submit">Kurzprofil erstellen</button>
+        </form>
+
+        <section class="panel output-panel" aria-live="polite">
+          <div class="outputHeader">
+            <div>
+              <p class="small-label">Output</p>
+              <h3>Dein Profil</h3>
+            </div>
+            <div class="output-actions">
+              <button id="copyProfileBtn" class="button mini" type="button" disabled>Kopieren</button>
+              <button id="downloadProfileBtn" class="button mini ghost-dark" type="button" title="Als MD-Datei herunterladen" aria-label="Als Markdown-Datei herunterladen" disabled>MD</button>
+            </div>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Output Ansicht">
+            <button class="tab active" data-profile-tab="short" type="button">Kurzprofil</button>
+            <button class="tab" data-profile-tab="long" type="button">Arbeitsvereinbarung</button>
+            <button class="tab" data-profile-tab="test" type="button">Test-Prompts</button>
+          </div>
+          <p class="output-hint">Kopiere das Kurzprofil für einen späteren Chat oder lade es als Datei herunter.</p>
+
+          <pre id="profileResult" tabindex="0">Hier erscheint dein Kurzprofil.</pre>
+        </section>
+      </div>
+      <div class="module-next">
+        <a class="button mini ghost-btn" href="#tandem">Zur Tandemarbeit</a>
+      </div>
+    </section>
+
+    <section id="tandem" class="module module-tandem">
+      <details id="tandemBlock" class="tandem-block">
+        <summary><h2>Arbeit im Tandem <span class="tandem-later">(folgt später)</span></h2></summary>
+        <p>Die fünf Cases sind Vorschläge. Wähle einen, der zu deiner Arbeit passt, oder bring eine eigene Aufgabe mit. Du kennst deinen Kontext am besten und kannst Auftrag, Vorgehen und Material daran anpassen. Für eigene Aufgaben kannst du zugelassene Unterlagen verwenden.</p>
+        <p><strong>Was soll besser werden?</strong> Nimm deinen bisherigen Arbeitsweg als Vergleich. Schau nach dem Test, ob sich das Ergebnis verbessert hat oder du Zeit gewinnst. Rechne die Prüfung und Nacharbeit mit ein.</p>
+
+        <div class="tandem-cases">
+          <details class="panel tandem-case" name="tandem-cases">
+            <summary><span class="tandem-case-title">Leeren Bericht aus einem Validierungsplan vorbereiten</span><span class="tandem-case-focus">Einen Entwurf mit vorbereiteten Tabellen erstellen.</span></summary>
+            <div class="tandem-case-body">
+              <p><strong>Wo KI helfen kann</strong><br />Wenn Pläne unterschiedlich formuliert sind, kann KI die Angaben für den Bericht zusammentragen und passende Tabellenzeilen vorbereiten. Die leere Berichtsvorlage gibt Struktur und Format vor.</p>
+
+              <h3>Ein möglicher Test</h3>
+              <p>Du könntest mit einer einzigen Tabelle beginnen und die übernommenen Angaben am Plan prüfen. Ein dritter Prüfpunkt im Plan zeigt, ob die zusätzliche Zeile korrekt übernommen wird. Wenn dich vor allem das CUP-Layout interessiert, probiere den Auftrag mit einer freigegebenen leeren Vorlage und prüfe die Ausgabe an dieser Vorlage.</p>
+
+              <div class="tandem-exercise-heading">
+                <h3>Beispielauftrag und Übungsmaterial</h3>
+                <button class="button mini" type="button" data-copy-exercise>Auftrag und Material kopieren</button>
+              </div>
+              <p class="tandem-prompt">Erstelle aus dem Plan einen leeren Berichtsentwurf in der Reihenfolge der Vorlage. Übernimm belegte Planangaben und markiere fehlende Planangaben als offen. Lass Messwerte, Bewertung, Fazit und Freigabe leer. Liste die Fundstellen für übernommene Angaben nach dem Entwurf separat auf.</p>
+              <h4>Fiktives Übungsmaterial</h4>
+              <pre class="tandem-sample" tabindex="0">Fiktiver Plan VP-021, Version 1.2
+§ 1 Projekt DEMO-17. Ziel ist die Prüfung einer digitalen Dokumentationsstrecke.
+§ 2 Prüfpunkte P1 „Vollständigkeit der Pflichtfelder“ und P2 „Zuordnung zum richtigen Vorgang“.
+§ 3 Prüfkriterium P1: Alle Pflichtfelder sind ausgefüllt. Prüfkriterium P2: noch offen.
+
+Vereinfachte Berichtsvorlage
+Kopfzeile mit Projekt und Planreferenz
+1. Ziel
+2. Ergebnisse mit einer Zeile je Prüfpunkt und den Spalten
+   Prüfpunkt | Prüfkriterium | Messwert oder Beobachtung | Bewertung
+3. Fazit und Freigabe</pre>
+              <p><strong>Prüfpunkt</strong><br />Der Entwurf nennt DEMO-17 und VP-021, Version 1.2. P1 und P2 stehen in der Tabelle. Bei P2 bleibt das Kriterium offen. Messwerte, Bewertung, Fazit und Freigabe bleiben leer.</p>
+            </div>
+          </details>
+
+          <details class="panel tandem-case" name="tandem-cases">
+            <summary><span class="tandem-case-title">Eine QM-Abweichung prüfen und Ursachen offenhalten</span><span class="tandem-case-focus">Dokumente vergleichen und die nächsten Belege für die Ursachenprüfung bestimmen.</span></summary>
+            <div class="tandem-case-body">
+              <p><strong>Wo KI helfen kann</strong><br />Beim Abgleich mehrerer Unterlagen kann KI Auffälligkeiten mit Fundstellen sammeln und alternative Erklärungen vorschlagen. Welche Ursache plausibel ist, klärst du anhand der Belege.</p>
+
+              <h3>Ein möglicher Test</h3>
+              <p>Halte eine Auffälligkeit fest, die du selbst siehst, und vergleiche sie mit dem Ergebnis aus dem Chat. Du könntest auch mit einer eigenen Vermutung einsteigen und nach dem Beleg fragen, der zwischen zwei Erklärungen unterscheiden würde. Die Fundstellen kannst du direkt in SOP, Checkliste und Protokoll prüfen.</p>
+
+              <div class="tandem-exercise-heading">
+                <h3>Beispielauftrag und Übungsmaterial</h3>
+                <button class="button mini" type="button" data-copy-exercise>Auftrag und Material kopieren</button>
+              </div>
+              <p class="tandem-prompt">Gleiche SOP, Checkliste und Protokoll ab. Nenne je Auffälligkeit die Fundstelle und trenne Beobachtung von Hypothese. Welche zwei Erklärungen sind mit den vorliegenden Informationen vereinbar? Welcher konkrete Nachweis würde sie unterscheiden? Markiere, was zur Ursache offenbleibt.</p>
+              <h4>Fiktives Übungsmaterial</h4>
+              <pre class="tandem-sample" tabindex="0">Fiktive SOP Q-17, Version 3, § 4
+Prüfschritt A und Prüfschritt B sind vorgesehen. Das Ergebnis von B ist zu dokumentieren.
+
+Checkliste CL-17, Kopfzeile und Abschnitt 2
+Die Checkliste verweist auf SOP Q-17, Version 2. Sie führt nur Prüfschritt A auf.
+
+Protokoll PR-17, Eintrag vom selben Tag
+„A erledigt.“ Zu B gibt es keinen Eintrag. Weitere Unterlagen liegen im Übungsfall nicht vor.</pre>
+              <p><strong>Prüfpunkt</strong><br />Die Checkliste verweist auf Version 2 und enthält Schritt B nicht. Das Protokoll enthält keinen Eintrag zu B. Ob B ausgeführt wurde, bleibt offen. Eine ursprüngliche Aufzeichnung zu B wäre ein möglicher nächster Nachweis.</p>
+            </div>
+          </details>
+
+          <details class="panel tandem-case" name="tandem-cases">
+            <summary><span class="tandem-case-title">Eine fachliche Aussage mit Quellen prüfen</span><span class="tandem-case-focus">Herausarbeiten, welche Aussage die Quellen tragen und welche Fragen offenbleiben.</span></summary>
+            <div class="tandem-case-body">
+              <p><strong>Wo KI helfen kann</strong><br />KI kann herausarbeiten, was zwei Quellen jeweils untersucht und gemessen haben. Das hilft dir zu prüfen, wie weit die Ergebnisse deine fachliche Aussage tragen.</p>
+
+              <h3>Ein möglicher Test</h3>
+              <p>Du könntest eine Schlussfolgerung aus den beiden Übungstexten ableiten lassen und Zahlen, Vergleichsgruppen und Fehlerarten an den Fundstellen prüfen. Wenn dich eine eigene Fachfrage mehr interessiert, nimm ein oder zwei zugängliche Originalquellen und teste den Auftrag daran.</p>
+
+              <div class="tandem-exercise-heading">
+                <h3>Beispielauftrag und Übungsmaterial</h3>
+                <button class="button mini" type="button" data-copy-exercise>Auftrag und Material kopieren</button>
+              </div>
+              <p class="tandem-prompt">Prüfe anhand der Quellen, ob digitale Checklisten Dokumentationsfehler verringern. Gib je Quelle die Fundstelle, den untersuchten Vergleich und das konkrete Ergebnis an. Unterscheide fehlende Pflichtfelder von allen Fehlerarten. Formuliere am Ende eine kurze Schlussfolgerung und sag, was offenbleibt. Nutze die Übungstexte als einzige Quellen.</p>
+              <h4>Fiktives Übungsmaterial</h4>
+              <pre class="tandem-sample" tabindex="0">Fiktive Quelle A, interner Pilotbericht, Abs. 2
+Von je 20 Protokollen fehlten vor Einführung der digitalen Checkliste in sechs Protokollen Pflichtfelder, danach in zwei. Gleichzeitig erhielt das Team eine Schulung. Weitere Fehlerarten wurden nicht erfasst.
+
+Fiktive Quelle B, Vergleichsbericht, Abs. 3
+Zwei Teams verwendeten im selben Zeitraum je 20 Protokolle. Beim digitalen Ablauf fehlten in drei Protokollen Pflichtfelder, beim Papierablauf in acht. Die Teams wurden nicht zufällig zugeteilt. Bei falschen Zuordnungen zeigte sich kein klarer Unterschied.</pre>
+              <p><strong>Prüfpunkt</strong><br />Beide Quellen zeigen weniger Protokolle mit fehlenden Pflichtfeldern beim digitalen Ablauf. Schulung und Teamunterschiede begrenzen die Ursachenaussage. Für andere Fehlerarten bleibt der Nutzen offen.</p>
+            </div>
+          </details>
+
+          <details class="panel tandem-case" name="tandem-cases">
+            <summary><span class="tandem-case-title">Eine Suchfrage zu einer Excel-Liste klären</span><span class="tandem-case-focus">Aus einer mehrdeutigen Anfrage prüfbare Suchkriterien ableiten.</span></summary>
+            <div class="tandem-case-body">
+              <p><strong>Wo KI helfen kann</strong><br />KI kann frei formulierte Fragen in Suchkriterien übersetzen und Mehrdeutigkeiten sichtbar machen. Für eine eindeutige ID oder einen festen Suchwert ist ein Excel-Filter ein direkter Weg zum Treffer.</p>
+
+              <h3>Ein möglicher Test</h3>
+              <p>Probiere die Frage nach dem Bericht aus und schau, ob ChatGPT die Mehrdeutigkeit erkennt und gezielt nachfragt. Für den Vergleich mit einem Excel-Filter kannst du die Liste unten ab Zelle A1 einfügen. Wenn dir der Filter schon alles liefert, hast du für deinen Case einen passenden Arbeitsweg gefunden.</p>
+
+              <div class="tandem-exercise-heading">
+                <h3>Beispielauftrag und Übungsmaterial</h3>
+                <button class="button mini" type="button" data-copy-exercise>Auftrag und Material kopieren</button>
+              </div>
+              <p class="tandem-prompt">Behandle die Liste als Blatt „Projekte“ mit dem Tabellenkopf in Zeile 1. Bearbeite diese Fragen einzeln. Wie ist der Stand beim Bericht? Was steht beim Status von PR-104? Gibt es PR-999? Nenne das jeweilige Suchkriterium und je Treffer Projektname, ID, Status, Blatt und Zeile. Wenn mehrere Projekte passen, zeige sie und frage, welches gemeint ist. Markiere leere Werte und fehlende Treffer.</p>
+              <h4>Fiktives Übungsmaterial</h4>
+              <pre class="tandem-sample" tabindex="0">ID	Projekt	Status	Team
+PR-101	Geräteübersicht	Offen	Team A
+PR-102	Bericht	In Arbeit	Team A
+PR-103	Checkliste	Erledigt	Team B
+PR-104	Bericht		Team B
+PR-105	Terminliste	Offen	Team C</pre>
+              <p><strong>Prüfpunkt</strong><br />„Bericht“ steht in Zeile 3 und 5. Weil zwei Projekte passen, ist eine Rückfrage nach der ID sinnvoll. Der Status von PR-104 in Zeile 5 ist leer. PR-999 hat keinen Treffer.</p>
+            </div>
+          </details>
+
+          <details class="panel tandem-case" name="tandem-cases">
+            <summary><span class="tandem-case-title">Angebot, Lieferschein und Rechnung abgleichen</span><span class="tandem-case-focus">Angaben aus drei Belegen zusammenführen und den Abgleich nachrechnen.</span></summary>
+            <div class="tandem-case-body">
+              <p><strong>Wo KI helfen kann</strong><br />Bei unterschiedlich aufgebauten Belegen kann KI Artikel, Mengen und Preise in einer Tabelle zusammenführen. Der Abgleich lässt sich danach mit klaren Rechenregeln prüfen, etwa in Excel.</p>
+
+              <h3>Ein möglicher Test</h3>
+              <p>Du könntest den Auftrag zunächst nur bis zur gemeinsamen Tabelle ausprobieren und prüfen, ob alle Werte richtig zugeordnet sind. Rechne dann die Mengen- und Preisabweichungen nach. Eine zweite Variante mit 10 berechneten Stück X und 20&nbsp;€ je Stück Y zeigt, ob der Ablauf auch eine passende Rechnung und eine noch offene Liefermenge korrekt abbildet.</p>
+
+              <div class="tandem-exercise-heading">
+                <h3>Beispielauftrag und Übungsmaterial</h3>
+                <button class="button mini" type="button" data-copy-exercise>Auftrag und Material kopieren</button>
+              </div>
+              <p class="tandem-prompt">Führe die Angaben aus Angebot, Lieferschein und Rechnung anhand der Artikelnummer in einer Tabelle zusammen und nenne die Belegreferenzen. Markiere Positionen mit unklarer Zuordnung. Zeige die Differenz zwischen berechneter und gelieferter Menge sowie zwischen Rechnungs- und Angebotsstückpreis. Weise die offene Liefermenge getrennt aus. Die Entscheidung über die Rechnung bleibt beim Menschen.</p>
+              <h4>Fiktives Übungsmaterial</h4>
+              <pre class="tandem-sample" tabindex="0">Fiktive Belege, alle Beträge netto
+
+Angebot A-17 (im Beispiel vereinbart)
+Artikelnummer | Menge | Stückpreis
+X | 12 Stück | 10,00 €
+Y | 5 Stück | 20,00 €
+
+Lieferschein L-17
+Bisher einzige Lieferung zu A-17. Heute ausgeliefert wurden 10 Stück von X und alle 5 Stück von Y.
+
+Rechnung R-17 zu Lieferschein L-17
+Position 1, Artikel X, Menge 12, Einzelpreis 10,00 €
+Position 2, Artikel Y, Menge 5, Einzelpreis 22,00 €</pre>
+              <p><strong>Prüfpunkt</strong><br />Bei X sind zwei Stück mehr berechnet als geliefert. Bei Y liegt der Stückpreis um 2 € über dem Angebot, insgesamt um 10 €. Im korrigierten Fall stimmen Rechnung, Lieferung und Angebotspreis überein. Zwei Stück X sind weiterhin zur Lieferung offen.</p>
+            </div>
+          </details>
+        </div>
+        <aside class="panel tandem-skill" aria-labelledby="tandem-skill-title">
+          <h3 id="tandem-skill-title">Einen erprobten Ablauf als Skill anlegen</h3>
+          <p>Ein Skill kann sich lohnen, wenn die Aufgabe wiederkehrt und dein Test zeigt, dass der Ablauf dir messbar hilft. Eine Auftragsvorlage, ein Excel-Filter oder eine Formel kann ebenfalls das passende Ergebnis sein.</p>
+          <ol>
+            <li><strong>Ablauf festhalten.</strong> Beschreibe, wann der Skill helfen soll, welche Eingaben er braucht und wie das Ergebnis aussehen soll. Ergänze deinen Prüfpunkt und den Umgang mit fehlenden Angaben.</li>
+            <li><strong>In ChatGPT anlegen.</strong> Öffne <strong>Plugins → Skills → Hinzufügen</strong> und wähle die Option zum Erstellen im Chat. Füge deinen Ablauf ein und bitte ChatGPT, daraus einen Skill zu machen.</li>
+            <li><strong>Installieren und testen.</strong> Prüfe den Entwurf und installiere den Skill über den angebotenen Schritt in ChatGPT. Teste ihn in einem neuen Chat an einem weiteren Beispiel und prüfe das Ergebnis.</li>
+          </ol>
+          <p>Falls Skills für dich gerade nicht verfügbar sind, speichere den Ablauf als Auftragsvorlage. <a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt" target="_blank" rel="noopener noreferrer">OpenAI-Anleitung zu Skills</a></p>
+        </aside>
+      </details>
+    </section>
+
+    <footer class="site-footer" aria-label="Credits">
+      <div>
+        <p class="small-label">Konzept & Umsetzung</p>
+        <strong>Samuel Tschepe</strong>
+        <span class="version-label">Dezember 2026</span>
+      </div>
+      <img src="hpi_dschool_logo_blue.png" alt="HPI d-school" />
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Kopiert</div>
+  <script src="app.js"></script>
+</body>
+</html>
